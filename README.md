@@ -1,294 +1,249 @@
 # 🏃 AthleteIQ Pro
 
-> **An AI-powered Decision Support Platform for Sports Performance, Health, and Training.**
+> **An AI Engineering project exploring how Retrieval-Augmented Generation (RAG), deterministic calculations, and evidence-based reasoning can support decision-making in sports science.**
 
-AthleteIQ Pro is an evidence-driven AI platform designed to help coaches, sports scientists, strength & conditioning professionals, physiotherapists, and performance analysts make informed decisions using scientific research, athlete-specific data, and explainable artificial intelligence.
-
-Unlike general-purpose AI assistants, AthleteIQ Pro does not provide generic recommendations. Every response is grounded in curated sports science knowledge, validated calculations, athlete history, and transparent reasoning to support high-impact decisions.
-
----
-
-# 🎯 Vision
-
-Every training decision matters.
-
-A single decision to increase training load, ignore fatigue, or return an athlete to play too early can affect performance, increase injury risk, or even end a career.
-
-AthleteIQ Pro exists to reduce subjective decision-making by combining evidence-based research with athlete-specific context, helping practitioners make safer and more informed performance decisions.
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3.11-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/LangChain-AI-green?style=flat-square" />
+  <img src="https://img.shields.io/badge/LangGraph-Agent-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG-Retrieval-purple?style=flat-square" />
+  <img src="https://img.shields.io/badge/ChromaDB-VectorDB-red?style=flat-square" />
+  <img src="https://img.shields.io/badge/OpenRouter-LLM-black?style=flat-square" />
+  <img src="https://img.shields.io/badge/Status-Under%20Development-yellow?style=flat-square" />
+</p>
 
 ---
 
-# 🚀 The Problem
+# Why AthleteIQ Pro?
 
-Sports professionals often make decisions using a combination of:
+Sports performance decisions are rarely based on a single factor.
 
-- Personal experience
-- Athlete feedback
-- Published research
-- Performance data
-- Wearable devices
-- Medical opinions
+A coach deciding whether an athlete should train today may need to consider:
 
-While each source is valuable, they are often disconnected.
-
-General AI tools can summarize information, but they cannot reliably:
-
-- Retrieve trusted sports science evidence
-- Perform validated sports calculations
-- Remember athlete history
-- Explain why a recommendation was made
-- Recognize situations that require professional medical referral
-
-AthleteIQ Pro bridges these gaps.
-
----
-
-# 💡 Our Solution
-
-AthleteIQ Pro is an AI Decision Support Platform that combines multiple AI engineering techniques into one workflow.
-
-The platform:
-
-- Retrieves evidence from a curated sports science knowledge base.
-- Uses athlete-specific history instead of generic responses.
-- Performs deterministic calculations using Python.
-- Explains recommendations with supporting evidence.
-- Identifies situations where AI should not provide advice.
-- Escalates medical emergencies to qualified healthcare professionals.
-
-The platform assists decision-making—it never replaces professional judgement.
-
----
-
-# ⚡ Core Features
-
-## 📚 Evidence-Based Knowledge Retrieval
-
-Instead of relying only on the language model, AthleteIQ Pro retrieves information from a curated sports science knowledge base before generating a response.
-
-This significantly reduces hallucinations and improves factual consistency.
-
----
-
-## 🧠 Athlete Context
-
-Every recommendation considers athlete-specific information including:
-
+- Sleep quality
 - Training load
-- Sleep
 - Recovery
-- HRV
-- RPE
 - Injury history
-- Previous interactions
+- Scientific literature
+- Previous athlete data
+- Current symptoms
 
-Recommendations become personalized rather than generic.
+Most AI assistants can answer questions, but they cannot reliably combine trusted evidence, athlete-specific context, and deterministic calculations into one explainable recommendation.
 
----
-
-## 📊 Deterministic Sports Calculations
-
-Critical calculations are never delegated to the LLM.
-
-Instead, AthleteIQ Pro performs mathematical calculations using Python, ensuring reproducible and accurate results.
-
-Examples include:
-
-- ACWR
-- Training Load
-- Recovery Metrics
-- Risk Scores
+AthleteIQ Pro explores how modern AI engineering techniques can be combined to build an **evidence-based decision support system**, rather than just another chatbot.
 
 ---
 
-## 🚨 Safety-First Design
+# The Problem
 
-AthleteIQ Pro recognizes situations where AI should not provide recommendations.
+Sports practitioners often rely on experience, intuition, wearable devices, research papers, and athlete feedback.
 
-Examples include:
+Each source provides valuable information, but they are rarely connected into a single decision-making workflow.
 
-- Chest pain
-- Loss of consciousness
-- Suspected concussion
-- Heat stroke
-- Severe injuries
+Large Language Models can summarize information, but they still have important limitations:
 
-In these situations, the system immediately recommends professional medical care instead of attempting diagnosis.
+- They may hallucinate facts.
+- They cannot perform guaranteed mathematical calculations.
+- They do not maintain structured athlete records by default.
+- They should not provide medical diagnoses.
+- They rarely explain why a recommendation was made.
 
----
-
-## 📈 Explainable AI
-
-Every recommendation includes the reasoning behind it.
-
-Instead of simply providing an answer, AthleteIQ Pro explains:
-
-- Why the recommendation was made
-- Which evidence supports it
-- Which athlete metrics influenced it
-- What uncertainty exists
+AthleteIQ Pro is being built to address these challenges through AI engineering rather than relying solely on prompting.
 
 ---
 
-# 🏗️ Architecture
+# Current Features
 
-The platform is being designed as a modular AI system.
+The current version of AthleteIQ Pro includes:
 
-Planned architecture includes:
+- 📚 Retrieval-Augmented Generation (RAG) using a curated sports science knowledge base
+- 🧠 Evidence-based question answering
+- 📊 Accurate ACWR (Acute:Chronic Workload Ratio) calculations using Python
+- 📝 Athlete metric logging
+- 🚨 Safety-first referral tool for medical emergencies
+- 📖 Explainable recommendations based on retrieved evidence
 
-- User Interface
-- Decision Engine
-- Multi-Agent Workflow
-- Retrieval Pipeline
-- Athlete Memory
-- Calculation Engine
-- Knowledge Base
-- Evaluation Pipeline
+---
 
-A detailed architecture document is available in:
+# Engineering Philosophy
+
+AthleteIQ Pro is built around one principle:
+
+> **AI should support decisions — not replace professional judgement.**
+
+The platform assists coaches, sports scientists, and performance staff by combining:
+
+- Scientific evidence
+- Athlete-specific information
+- Deterministic calculations
+- Transparent reasoning
+
+Final decisions always remain with qualified professionals.
+
+---
+
+# Why These Technologies?
+
+## Why Retrieval-Augmented Generation (RAG)?
+
+Sports science research changes continuously.
+
+Instead of relying only on what the language model already knows, AthleteIQ Pro retrieves information from a curated knowledge base before generating a response.
+
+This improves factual consistency while reducing hallucinations.
+
+---
+
+## Why Python Calculations?
+
+Language models predict words.
+
+They do not perform guaranteed mathematical calculations.
+
+Critical metrics such as ACWR are calculated using Python to ensure deterministic and reproducible results.
+
+---
+
+## Why LangGraph?
+
+Decision support requires more than a single prompt.
+
+LangGraph provides a structured workflow where the agent can retrieve evidence, perform calculations, and decide which action to take before generating a response.
+
+---
+
+## Why a Knowledge Base?
+
+Rather than allowing the model to answer from general internet knowledge, AthleteIQ Pro retrieves information from curated sports science resources.
+
+This makes recommendations more consistent, explainable, and evidence-driven.
+
+---
+
+# Current Architecture
 
 ```
-docs/ARCHITECTURE.md
+Coach / Sports Scientist
+            │
+            ▼
+     AthleteIQ Pro
+            │
+     Decision Agent
+            │
+ ┌──────────┼──────────┐
+ │          │          │
+ ▼          ▼          ▼
+RAG      Calculator   Safety Check
+ │          │          │
+ └──────────┼──────────┘
+            │
+            ▼
+  Evidence-Based Recommendation
 ```
 
 ---
 
-# 🧪 Engineering Principles
+# Technology Stack
 
-AthleteIQ Pro follows several engineering principles.
-
-### Evidence over Opinion
-
-Recommendations are supported by scientific evidence whenever possible.
-
-### Deterministic over Probabilistic
-
-Mathematical operations are performed by code—not language models.
-
-### Decision Support, Not Decision Replacement
-
-The platform supports practitioners rather than replacing them.
-
-### Safety First
-
-High-risk situations always prioritize athlete wellbeing.
-
-### Explainability
-
-Every recommendation should be understandable by the end user.
-
----
-
-# 🛠️ Planned Technology Stack
-
-| Layer | Technology |
-|----------|-----------------------------|
+| Component | Technology |
+|------------|------------|
 | Language | Python |
 | AI Framework | LangChain |
 | Agent Framework | LangGraph |
 | Vector Database | ChromaDB |
 | Embeddings | Sentence Transformers |
 | LLM | OpenRouter |
-| Backend | FastAPI *(planned)* |
-| Frontend | Streamlit *(current MVP)* |
-| Testing | Pytest |
-| Version Control | Git + GitHub |
+| Frontend | Streamlit |
+| Version Control | Git & GitHub |
 
 ---
 
-# 📂 Repository Structure
+# Repository Structure
 
 ```
 athleteiq-pro/
 
-README.md
-
-docs/
-
-src/
-
-tests/
-
-data/
+├── README.md
+├── requirements.txt
+├── docs/
+│
+├── src/
+│   ├── agent/
+│   ├── tools/
+│   ├── rag/
+│   ├── evaluation/
+│   └── utils/
+│
+├── data/
+│
+├── tests/
+│
+└── app/
 ```
 
-Detailed documentation is available inside the `docs` folder.
-
 ---
 
-# 🗺️ Roadmap
+# Development Roadmap
 
-## Sprint 0
+This project is being built incrementally to learn modern AI engineering concepts.
+
+### Phase 1
 - Repository setup
 - Documentation
-- Project architecture
+- RAG pipeline
 
-## Sprint 1
-- RAG Pipeline
-- Knowledge Base
-- Evidence Retrieval
+### Phase 2
+- Athlete memory
+- Session history
+- Better retrieval
 
-## Sprint 2
-- Athlete Memory
-- Session History
-- Context Management
+### Phase 3
+- Multi-agent workflows
+- Risk assessment
+- Decision engine
 
-## Sprint 3
-- Multi-Agent Decision Workflow
-- Risk Assessment
-- Recommendation Engine
+### Phase 4
+- Evaluation framework
+- Prompt optimization
+- Automated testing
 
-## Sprint 4
-- Evaluation Framework
-- Benchmarking
-- Prompt Optimization
-
-## Sprint 5
-- Deployment
+### Phase 5
+- Production deployment
+- API
 - Monitoring
-- Production Readiness
+- CI/CD
 
 ---
 
-# 📚 Learning Goals
+# Learning Journey
 
-This repository is also a learning project.
+AthleteIQ Pro is intentionally built as a public learning project.
 
-Each major feature is built from first principles to understand:
+Every feature added to this repository follows four principles:
 
-- AI Engineering
-- Retrieval-Augmented Generation (RAG)
-- LangChain
-- LangGraph
-- Prompt Engineering
-- Multi-Agent Systems
-- Memory
-- Evaluation
-- Responsible AI
-- Production AI Systems
+1. Build the feature.
+2. Document the architecture.
+3. Evaluate the results.
+4. Explain what was learned.
 
-Every architectural decision is documented throughout the project.
+The goal is not only to build an AI system, but also to understand the engineering decisions behind every component.
 
 ---
 
-# 🤝 Contributing
+# Project Status
 
-At the moment, AthleteIQ Pro is an active learning and development project.
+🚧 **Active Development**
 
-Contribution guidelines will be added as the project matures.
+AthleteIQ Pro is currently being redesigned from the ground up as a modular AI Engineering project.
 
----
-
-# 📄 License
-
-This project is released under the MIT License.
+The repository will evolve over multiple development sprints, with each sprint introducing a new AI engineering concept and documenting the reasoning behind its implementation.
 
 ---
 
-# 👨‍💻 Author
+# Author
 
-**Shiva Shankar S**
+## Shiva Shankar S
 
-MCA Student • AI/ML Engineer
+MCA Student • AI Engineering Enthusiast
 
-Building practical AI systems focused on decision support, safety, and explainable artificial intelligence.
+Building practical AI systems focused on explainability, evidence-based decision support, and responsible AI.
